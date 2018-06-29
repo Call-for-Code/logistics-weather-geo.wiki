@@ -1,0 +1,46 @@
+# Data Resources
+
+## Key data sets
+
+### Transportation
+
+- [OpenStreetMap](https://www.openstreetmap.org/)
+
+### Elevation
+
+- [USGS](https://data.usgs.gov/datacatalog/#fq=keywords%3A(%22elevation%22)&q=*%3A*)
+
+### Land cover
+
+(to fill in)
+
+### Water bodies
+
+(to fill in)
+
+### Satellite imagery
+
+- [European Space Agency](https://earth.esa.int/web/guest/data-access)
+- [NASA](https://earthdata.nasa.gov/earth-observation-data/imagery)
+
+### Hazards
+
+- Earthquakes
+  - [USGS Earthquake Hazards Program](https://earthquake.usgs.gov/earthquakes/) and [real-time data feeds](https://earthquake.usgs.gov/earthquakes/feed/)
+  - [Developer APIs for Python, Matlab and R](https://github.com/usgs/devcorner)
+- Wildfires
+  - [Global Forest Watch Fires](https://fires.globalforestwatch.org/home/)
+  - [Global Fire Emissions database](http://www.globalfiredata.org/) 
+- Landslides
+- Tsunamis
+  - [Pacific Tsunami Warning Center](http://ptwc.weather.gov/)
+- Hurricanes
+- Volcanic activity
+  - [Global Volcanic Activity](https://volcano.si.edu/reports_weekly.cfm)
+
+## Data Portals
+
+- [US Geological Survey](https://data.usgs.gov/datacatalog)
+- [UNdata](http://data.un.org/)
+- [UN Sustainable Development Goal indicators](https://unstats.un.org/sdgs/indicators/database/)
+- [American Red Cross Map Services & Data Catalog](http://maps.redcross.org/website/Services/ARC_Services.html)
