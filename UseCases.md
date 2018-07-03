@@ -7,6 +7,16 @@ Build applications that improve disaster preparedness, build resilient communiti
 
 This scope includes reducing vulnerability by preparing populations for disaster risk over the long run, forecasting impending threats to improve precautionary measures in the short term, responding to medical needs during the disaster, and improving the overall resiliency of communities to rebuild health services in the wake of major disruptions.
 
+## American Red Cross statement
+
+"Get people what they need, where they are, and when they need it"
+
+- Where is the damage
+- Visualizing that data
+- Make decisions about movement and dispatch of resources
+- Longer-term (post-disaster) damage assessment
+- "A good player goes where the puck is. A great player goes where the puck _is going to be_."  (predictive analytics)
+
 ## References
 
 - [Sendai Framework for Disaster Risk Reduction](https://www.unisdr.org/we/coordinate/sendai-framework)
