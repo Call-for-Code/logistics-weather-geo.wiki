@@ -2,6 +2,10 @@
 
 ## Key data sets
 
+### Weather
+
+- [Weather Company](https://developer.ibm.com/code/2018/06/18/build-your-call-for-code-application-with-the-weather-company-apis/)
+
 ### Transportation
 
 - [OpenStreetMap](https://www.openstreetmap.org/)
