@@ -1,7 +1,7 @@
 # Welcome to the logistics-weather-geo wiki!
 
-The issue: Natural disaster preparedness and relief.
-How will you answer the call?
+_"Get people what they need, where they are, and when they need it"_
+
 
 ## Topics
 
