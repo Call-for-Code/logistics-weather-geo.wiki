@@ -1,7 +1,10 @@
 # Data Resources
 
-## Key data sets
+## Health
 
+- [Healthdata.gov](https://www.healthdata.gov/search/type/dataset)
+
+## Geospatial
 ### Weather
 
 - [Weather Company](https://developer.ibm.com/code/2018/06/18/build-your-call-for-code-application-with-the-weather-company-apis/)
