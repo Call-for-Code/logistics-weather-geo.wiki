@@ -36,7 +36,8 @@
   - [USGS Earthquake Hazards Program](https://earthquake.usgs.gov/earthquakes/) and [real-time data feeds](https://earthquake.usgs.gov/earthquakes/feed/)
   - [Developer APIs for Python, Matlab and R](https://github.com/usgs/devcorner)
 - Wildfires
-  - [Global Forest Watch Fires](https://fires.globalforestwatch.org/home/)
+  - [Active Fires (_NASA_)](https://firms.modaps.eosdis.nasa.gov/active_fire/)
+  - [Global Forest Watch Fires (_multiple sources_)](https://fires.globalforestwatch.org/home/)
   - [Global Fire Emissions database](http://www.globalfiredata.org/) 
 - Landslides
 - Tsunamis
