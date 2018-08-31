@@ -19,11 +19,11 @@
 
 ### Land cover
 
-(to fill in)
+- [9 Free Global Land Cover / Land Use Data Sets](https://gisgeography.com/free-global-land-cover-land-use-data/)
 
 ### Water bodies
 
-(to fill in)
+- [Natural Earth](http://www.naturalearthdata.com/downloads/10m-physical-vectors/)
 
 ### Satellite imagery
 
