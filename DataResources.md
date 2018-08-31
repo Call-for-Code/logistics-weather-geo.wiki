@@ -40,6 +40,7 @@
   - [Global Forest Watch Fires (_multiple sources_)](https://fires.globalforestwatch.org/home/)
   - [Global Fire Emissions database (_historical data_)](http://www.globalfiredata.org/) 
 - Landslides
+  - [Landslides @ NASA](https://pmm.nasa.gov/landslides/index.html)
 - Tsunamis
   - [Pacific Tsunami Warning Center](http://ptwc.weather.gov/)
 - Hurricanes
