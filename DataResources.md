@@ -49,6 +49,7 @@
 
 ## Data Portals
 
+- [Natural Earth](http://www.naturalearthdata.com/downloads/10m-physical-vectors/)
 - [US Geological Survey](https://data.usgs.gov/datacatalog)
 - [UNdata](http://data.un.org/)
 - [UN Sustainable Development Goal indicators](https://unstats.un.org/sdgs/indicators/database/)
