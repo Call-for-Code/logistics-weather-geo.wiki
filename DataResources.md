@@ -44,6 +44,7 @@
 - Tsunamis
   - [Pacific Tsunami Warning Center](http://ptwc.weather.gov/)
 - Hurricanes
+  - [Weather Company Global Weather Alerts](https://callforcode.weather.com/doc/v3-global-weather-notification-headlines/)
 - Volcanic activity
   - [Volcano data feed (_Smithsonian_)](https://volcano.si.edu/database/webservices.cfm)
   - [Global Volcanic Activity](https://volcano.si.edu/reports_weekly.cfm)
