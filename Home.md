@@ -11,6 +11,6 @@ _"Get people what they need, where they are, and when they need it"_
 ## Key Links
 
 - [Main Call for Code web site](https://callforcode.org/)
-- [IBM Coders discussion on Logistics & Weather tech area](https://ibmcoders.influitive.com/discussions/CFC-improve-logistics)
+- [Call for Code #extremeweather slack channel](https://callforcode.slack.com/archives/CBX66DPQE)
 
 
